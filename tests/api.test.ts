@@ -12,7 +12,7 @@ const server=createServer(async(req,res)=>{
  const chunks:Buffer[]=[];for await(const chunk of req)chunks.push(Buffer.from(chunk));const payload=Buffer.concat(chunks);
  const path=req.url||'/';const url='http://localhost'+path;
  const headers=new Headers();for(const [k,v] of Object.entries(req.headers)){if(typeof v==='string')headers.set(k,v);}
- const response=await handleApi(new Request(url,{method:req.method,headers,...(payload.length?{body:payload}: {})}),new URL(url).pathname.replace(/^\/api\/v1\//,'').split('/'));
+ const response=await handleApi(new Request(url,{method:req.method,headers,...(payload.length?{body:payload.toString('utf8')}: {})}),new URL(url).pathname.replace(/^\/api\/v1\//,'').split('/'));
  res.statusCode=response.status;response.headers.forEach((v,k)=>res.setHeader(k,v));res.end(await response.text());
 });
 test('Route handler protects bookings (401 unauthenticated, 200 authenticated), verifies 201/409/422 and staff status progression',async()=>{
