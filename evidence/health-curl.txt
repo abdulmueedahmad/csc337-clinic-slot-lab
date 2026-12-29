@@ -1,0 +1,7 @@
+Actual GitHub Actions curl output (run 52509531110, job 162451501406):
+2026-12-29T11:20:11.2020509Z ##[group]Run curl --fail-with-body --max-time 30 -i -H 'x-correlation-id: exam-SP23-BCS-004' https://csc337-clinic-slot-lab.vercel.app/api/health
+2026-12-29T11:20:11.2022636Z curl --fail-with-body --max-time 30 -i -H 'x-correlation-id: exam-SP23-BCS-004' https://csc337-clinic-slot-lab.vercel.app/api/health
+2026-12-29T11:20:11.4707867Z HTTP/2 200 
+2026-12-29T11:20:11.4710068Z content-type: application/json
+2026-12-29T11:20:11.4715998Z x-correlation-id: exam-SP23-BCS-004
+2026-12-29T11:20:11.4733401Z {"status":"healthy","uptime":206,"timestamp":"2026-12-29T11:20:11.463Z","dependencies":{"api":"up"}}
