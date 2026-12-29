@@ -1,0 +1,14 @@
+name: Health correlation evidence
+on:
+  push:
+    paths:
+      - '.github/workflows/health-evidence.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Request live health with exam correlation ID
+        run: curl --fail-with-body --max-time 30 -i -H 'x-correlation-id: exam-SP23-BCS-004' https://csc337-clinic-slot-lab.vercel.app/api/health

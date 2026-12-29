@@ -1,0 +1,24 @@
+GitHub Actions run 52508739498, job 162448787378, commit caf800b. Actual selected output from job logs.
+2026-12-29T11:15:44.3421878Z ##[group]Run npm test
+2026-12-29T11:15:44.4433142Z > csc337-clinic-slot-lab@1.0.0 test
+2026-12-29T11:15:44.4433779Z > node -e "process.env.NODE_ENV='test'; require('jest').run(['--runInBand'])"
+2026-12-29T11:15:45.6473537Z PASS tests/api.test.ts
+2026-12-29T11:15:46.1610060Z PASS tests/booking-form.test.tsx
+2026-12-29T11:15:46.2698088Z PASS tests/resource-card.test.tsx
+2026-12-29T11:15:46.2719546Z Test Suites: 3 passed, 3 total
+2026-12-29T11:15:46.2720202Z Tests:       3 passed, 3 total
+2026-12-29T11:15:46.2720699Z Snapshots:   0 total
+2026-12-29T11:15:46.2721172Z Time:        1.031 s
+2026-12-29T11:15:46.2721591Z Ran all test suites.
+2026-12-29T11:15:46.5049923Z > csc337-clinic-slot-lab@1.0.0 test:logic
+2026-12-29T11:15:46.5050674Z > node --test tests/domain.test.mts
+2026-12-29T11:15:46.6635897Z # tests 3
+2026-12-29T11:15:46.6636645Z # pass 3
+2026-12-29T11:15:46.6637000Z # fail 0
+2026-12-29T11:15:58.5926511Z  ✓ Compiled successfully in 8.6s
+2026-12-29T11:16:09.9180356Z Route (app)                                 Size  First Load JS
+2026-12-29T11:16:09.9184194Z ├ ƒ /api/health                            133 B         103 kB
+2026-12-29T11:16:09.9185649Z ├ ƒ /dashboard                             13 kB         125 kB
+2026-12-29T11:16:09.9189090Z ├ ƒ /resources                             162 B         106 kB
+2026-12-29T11:16:09.9189870Z ├ ● /resources/[id]                        168 B         106 kB
+2026-12-29T11:16:09.9190637Z └ ƒ /staff                               1.03 kB         113 kB

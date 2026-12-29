@@ -1,0 +1,7 @@
+Actual Vercel runtime logs for isolated lab deployment dpl_6YEHe3YCWoQ1a9ieaKKPWjntvMEj; browser requests 29 December 2026. Selected unmodified Pino lines ordered by timestamp.
+{"level":30,"time":1798543028032,"correlationId":"b745a559-000f-4a67-992e-2bd3bf5695ac","method":"POST","path":"/api/v1/bookings","msg":"request started"}
+{"level":30,"time":1798543028033,"correlationId":"b745a559-000f-4a67-992e-2bd3bf5695ac","method":"POST","path":"/api/v1/bookings","status":201,"durationMs":1,"msg":"request finished"}
+{"level":30,"time":1798543032896,"correlationId":"8b0c3acb-108b-45c3-b7b1-de296875ccec","method":"POST","path":"/api/v1/bookings","msg":"request started"}
+{"level":30,"time":1798543032898,"correlationId":"8b0c3acb-108b-45c3-b7b1-de296875ccec","method":"POST","path":"/api/v1/bookings","status":409,"durationMs":2,"msg":"request finished"}
+{"level":30,"time":1798543073614,"correlationId":"bc644497-be98-4ed9-addf-067ee6d91dfb","method":"GET","path":"/api/health","msg":"request started"}
+{"level":30,"time":1798543073690,"correlationId":"bc644497-be98-4ed9-addf-067ee6d91dfb","method":"GET","path":"/api/health","status":200,"durationMs":76,"msg":"request finished"}
