@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function NotFound(){return <div className="wrap py-20"><div className="panel max-w-xl"><p className="text-sm font-semibold text-teal">404 • NOT FOUND</p><h1 className="mt-2 text-4xl font-bold">Clinic slot not found</h1><p className="my-5 text-slate-600">This resource does not exist or the address is incorrect.</p><Link className="btn" href="/resources">Back to clinic slots</Link></div></div>}
