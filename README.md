@@ -6,7 +6,7 @@ This separate academic demo does not connect to the real Dr. Sharif ENT Clinic, 
 2. Copy `.env.example` to `.env.local`, replace both signing secrets with independently generated random values (e.g. `openssl rand -hex 32`), and retain the local URLs.
 3. Run `npm run dev`; open http://localhost:3000.
 4. Run `npm test` (2 component tests and one Supertest route-handler integration test). `npm run test:logic` independently checks domain rules on Node 22+ with TypeScript support.
-5. For deployment, set the Vercel production variables API_BASE_URL and NEXTAUTH_URL to the lab project's public origin. Set NEXTAUTH_SECRET and API_TOKEN_SECRET as independent random encrypted values. Do not commit secrets. The API base URL can instead point to the existing compatible midterm API if available.
+5. For deployment, set the Vercel production variables API_BASE_URL and NEXTAUTH_URL to the lab project's public origin. Set NEXTAUTH_SECRET and API_TOKEN_SECRET as independent random encrypted values. Do not commit secrets. This self-contained deployment uses its own API origin; replacing it with a different backend also requires adapting the browser API proxy.
 ## Academic demo accounts (as specified by exam)
 - Student: student1 / pass1234
 - Staff: staff1 / pass1234
